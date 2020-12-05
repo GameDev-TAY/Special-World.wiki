@@ -51,6 +51,7 @@
 * **What different strategies can they use to win the game?**
 
 ### _Section 8 - Economy:_
+***
 
 * **Is there an economic system that can fit your game - internal (in-game) trading (or external) out-of-game trading?**
 
