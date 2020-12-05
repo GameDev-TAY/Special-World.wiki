@@ -34,14 +34,14 @@
 ### Section 5 -Information:
 ***
 
-*How much and exactly what information will the player have about the status of the game at any given moment? How will the player get information about the game status?
+* How much and exactly what information will the player have about the status of the game at any given moment? How will the player get information about the game status?
 
-*What will be the player's perspective on the world? Why did you choose this point of view?
+* What will be the player's perspective on the world? Why did you choose this point of view?
 
 ### Section 6 -Control:
 ***
 
-*What will be the player's method of controlling the state of the game: will his control be direct or indirect?
+* What will be the player's method of controlling the state of the game: will his control be direct or indirect?
 Is it in real-time or according to theories? Using the keyboard/mouse/other methods?
 
 ### Section 7 - Choices & Strategies:
@@ -51,5 +51,5 @@ Is it in real-time or according to theories? Using the keyboard/mouse/other meth
 
 ### Section 8 - Economy:
 
-*Is there an economic system that can fit your game - internal (in-game) trading (or external) out-of-game trading (?
+* Is there an economic system that can fit your game - internal (in-game) trading (or external) out-of-game trading?
 
