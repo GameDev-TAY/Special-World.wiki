@@ -3,6 +3,7 @@
 In this game we create a game whose goal is to raise awareness about people with disabilities while the player enjoys the game, the story, the graphics and the tasks.
 
 **About us:**
+
 Hi we are [Tom Latin](https://github.com/TomLatin) ,
 [Yirat Peleg](https://github.com/yiratpeleg) ,
 [Ariel Duek](https://github.com/ArielDuek) .
