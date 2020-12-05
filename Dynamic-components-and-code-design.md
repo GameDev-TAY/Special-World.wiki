@@ -1,4 +1,4 @@
-### Section 1 - Objects:
+### _Section 1 - Objects:_
 ***
 
 * **What objects (GameObject) will be in your game?**
@@ -6,7 +6,7 @@
 * **When will each of the objects be created/destroyed?**
 
 
-### Section 2 -Component:
+### _Section 2 - Component:_
 ***
 
 * **What components will be in your game?**
@@ -15,7 +15,7 @@
 
 * **How do you design the components so that they are small and focused and reusable?**
 
-### Section 3 - Properties\Fields:
+### _Section 3 - Properties\Fields:_
 ***
 * **What will be the properties (fields) of each component?**
 
@@ -23,13 +23,13 @@
 
 * **What characteristics can be changed by the designers (through the Inspector), and which will be defined as fixed in the code?**
 
-### Section 4 -The behaviors:
+### _Section 4 -The behaviors:_
 ***
 * **What will be the behaviors (methods) of each component?**
 
 * **What complex phenomena will be created in the world of the game, as a result of the simple rules of behavior of different objects?**
 
-### Section 5 -Information:
+### _Section 5 - Information:_
 ***
 
 * **How much and exactly what information will the player have about the status of the game at any given moment?**
@@ -38,19 +38,19 @@
 
 * **What will be the player's perspective on the world? Why did you choose this point of view?**
 
-### Section 6 -Control:
+### _Section 6 - Control:_
 ***
 
 * **What will be the player's method of controlling the state of the game: will his control be direct or indirect?
    Is it in real-time or according to theories? Using the keyboard/mouse/other methods?**
 
-### Section 7 - Choices & Strategies:
+### _Section 7 - Choices & Strategies_:
 ***
 
 * **What will be the choices your players will have to make during the game?**
 * **What different strategies can they use to win the game?**
 
-### Section 8 - Economy:
+### _Section 8 - Economy:_
 
 * **Is there an economic system that can fit your game - internal (in-game) trading (or external) out-of-game trading?**
 
