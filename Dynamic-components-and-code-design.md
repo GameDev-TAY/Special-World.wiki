@@ -1,7 +1,7 @@
 ### Section 1 - Objects:
 ***
 
-* **What objects (GameObject) will be in your game? **
+* **What objects (GameObject) will be in your game?**
 
 * **When will each of the objects be created/destroyed?**
 
@@ -9,7 +9,7 @@
 ### Section 2 -Component:
 ***
 
-* **What components will be in your game? **
+* **What components will be in your game?**
 
 * **Which one will you ride on each game object?**
 
@@ -17,7 +17,7 @@
 
 ### Section 3 - Properties\Fields:
 ***
-*** What will be the properties (fields) of each component?**
+* **What will be the properties (fields) of each component?**
 
 * **How do you set the numerical properties so that the game is balanced? Suggest numbers Initials make sense; Explain the calculation you made to reach these numbers.**
 
@@ -36,19 +36,19 @@
 
 * **How will the player get information about the game status?**
 
-* What will be the player's perspective on the world? Why did you choose this point of view?
+* **What will be the player's perspective on the world? Why did you choose this point of view?**
 
 ### Section 6 -Control:
 ***
 
-* **What will be the player's method of controlling the state of the game: will his control be direct or indirect?**
+* **What will be the player's method of controlling the state of the game: will his control be direct or indirect?
    Is it in real-time or according to theories? Using the keyboard/mouse/other methods?**
 
 ### Section 7 - Choices & Strategies:
 ***
 
-* **What will be the choices your players will have to make during the game? **
-*** What different strategies can they use to win the game?**
+* **What will be the choices your players will have to make during the game?**
+* **What different strategies can they use to win the game?**
 
 ### Section 8 - Economy:
 
