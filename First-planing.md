@@ -1,5 +1,3 @@
-#### ![image](https://user-images.githubusercontent.com/57855070/100872839-19b0c800-34ab-11eb-9813-9dc852fd79db.png)
-
 ### ***The essence of the game***
 ***
 **tagline:**
@@ -10,7 +8,7 @@ Come find the lost treasure and learn to know a special world.
 
 The game "Special World" is a unique adventure game which is suitable for people who want to learn about 8 different types of disabilities. This game will raise awareness about this topic among the players who will play it.
 Unlike games that deal with a specific disability, here will be an overview of 8 types of disabilities within one game!
-This is a different game content and experience from the rest of the games, which will make people attracted to the game.
+This is different game content and experience from the rest of the games, which will make people attracted to the game.
 
 **Platform:** PC <br />
 
