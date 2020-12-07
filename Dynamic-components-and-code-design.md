@@ -1,7 +1,7 @@
 ### _Section 1 - Objects:_
 ***
 
-* ### **What objects (GameObject) will be in your game?**
+* ### **What objects (GameObject) will be in your game? When will each of the objects be created/destroyed?**
     * ### **Objects that will exist throughout the game:**
       1. **The player (hero) -** a human figure that will be created at the beginning of the game and destroyed at the end of the game.
       2. **People -** A human figure with identical attributes will be created from prefab. Will be created at the beginning of each city and will be 
@@ -30,7 +30,7 @@
             of the game.
     * ### **Objects within the mission in a city characterized by blindness and visual impairment:**
 
-* **When will each of the objects be created/destroyed?**
+
 
 
 ### _Section 2 - Component:_
@@ -81,4 +81,7 @@
 ***
 
 * **Is there an economic system that can fit your game - internal (in-game) trading (or external) out-of-game trading?**
+
+    We have no internal or external economy. The resources that the player finds cannot be traded and we do not have a business model, the game is non- 
+    profit.
 
