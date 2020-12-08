@@ -52,7 +52,6 @@
 
 ### _Section 4 -The behaviors:_
 ***
-* **What will be the behaviors (methods) of each component?**
 
 * **What complex phenomena will be created in the world of the game, as a result of the simple rules of behavior of different objects?**
 
