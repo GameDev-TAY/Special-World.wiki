@@ -58,11 +58,18 @@
 ### _Section 5 - Information:_
 ***
 
-* **How much and exactly what information will the player have about the status of the game at any given moment?**
+* **How much and exactly what information will the player have about the status of the game at any given moment?How will the player get information about the game status?**
+  * Using the map from top left he will know how many pieces of map he had collected.
+  * With the help of the map from the top right (minimap) he will know where he was in the world.
+  * With the help of the clock in the missions, the player will know how much time he had left in the mission.
+  * Using the backpack on the bottom right he will know how many resources he had collected.
 
-* **How will the player get information about the game status?**
+* **What will be the player's perspective on the world?Why did you choose this point of view?**
 
-* **What will be the player's perspective on the world? Why did you choose this point of view?**
+    The player will have two options to choose from:
+    1. The player will see himself as a third person (as in the familiar game (GTA))
+    2. The player will see the world through the eyes of the player's character. <br />
+       It is important to note that the player will in any case also see his position in the world from an aerial point of view, using the minimap.
 
 ### _Section 6 - Control:_
 ***
@@ -70,11 +77,14 @@
 * **What will be the player's method of controlling the state of the game: will his control be direct or indirect?
    Is it in real-time or according to theories? Using the keyboard/mouse/other methods?**
 
+Direct real-time control with keyboard and mouse.
+
 ### _Section 7 - Choices & Strategies_:
 ***
 
-* **What will be the choices your players will have to make during the game?**
-* **What different strategies can they use to win the game?**
+* **What will be the choices your players will have to make during the game?What different strategies can they use to win the game?**
+    * Will he spend time trying to get through tasks quickly or gathering resources to help him get through the tasks most easily.
+    * At what stage will the player use the resources he found during the mission. Because the use of some resources is timed.
 
 ### _Section 8 - Economy:_
 ***
