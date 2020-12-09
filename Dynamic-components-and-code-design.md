@@ -41,9 +41,14 @@
 ### _Section 2 - Component:_
 ***
 
-* **What components will be in your game?**
-
-* **Which one will you ride on each game object?**
+* **What components will be in your game? Which one will you composite on each game object?**
+> **The Player - GameObject:** <br />
+    sprite renderer, Collider, Rigidbody, Animation, minimapicon, Tag. <br />
+    mover - a script that will allow movement with the help of arrows. <br />
+    Resource Connection: A script that will connect the player to a resource when the player chooses to use it (we may do this differently). <br />
+    Collector - A script that will allow the collection of resources. <br />
+    
+ 
 
 * **How do you design the components so that they are small and focused and reusable?**
 
