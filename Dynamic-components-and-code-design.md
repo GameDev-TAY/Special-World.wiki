@@ -63,9 +63,26 @@
 > **eyeglasses - GameObject:** <br />
      sprite renderer, Rigidbody, and A script that makes the player see the world well and not blur.
 
-> **Map - UI image:** 
+> **Map - UI image:** <br />
     8 sprite renderer - After the player collects a piece of the map, the map image will be updated.
 
+> **Minimap - Raw image:** <br />
+    Raw image –IN--> render texture –IN--> camera.
+
+> **Structures - GameObject:** <br />
+    sprite renderer, Collider, tag.
+
+> **Nature - GameObject:** <br />
+    sprite renderer, Collider, tag.
+
+> **City - GameObject:**
+    sprite renderer, Collider, Rigidbody, Tag.
+
+> **A piece of the map - GameObject:**
+    Collider, Tag.
+    changeImage - A script that will change the map icon according to the number of pieces of the map that the player has collected so far.
+    addButton - A script that will add a button that if the player clicks on it will move to the next city, the button will appear only after collecting 
+    the piece that city.
 
 * **How do you design the components so that they are small and focused and reusable?**
 
