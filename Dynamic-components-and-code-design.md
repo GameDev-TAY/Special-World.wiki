@@ -110,13 +110,39 @@
 
 ### _Section 3 - Properties\Fields:_
 ***
-* **What will be the properties (fields) of each component? How do you set the numerical properties so that the game is balanced? Suggest numbers Initials make sense; Explain the calculation you made to reach these numbers.**
-> **The player:**
-  Walking speed - 4 km / h like the average person
-  Running speed - 10 km / h like the average person
-  Jump strength - Relative to the player's mass So suppose the man's mass is 50 kilos then he is given 50 Newtons up.
+* **What will be the properties (fields) of each component? How do you set the numerical properties so that the game is balanced? Suggest numbers Initials make sense; Explain the calculation you made to reach these numbers. What characteristics can be changed by the designers (through the Inspector), and which will be defined as fixed in the code?**
 
-* **What characteristics can be changed by the designers (through the Inspector), and which will be defined as fixed in the code?**
+> **The player:** <br /> 
+    Everything can be changed by the Inspector.
+    Walking speed - 4 km / h like the average person. <br />
+    Running speed - 10 km / h like the average person. <br />
+    Jump strength - Relative to the player's mass So suppose the man's mass is 50 kilos then he is given 50 Newtons up. <br />
+    Additional parameters that can be changed both through the interface and through the Inspector: Key change (right, left, top, down, Run, jump and 
+    animation of dance).
+
+> **people:** <br /> 
+    Automatic movement - speed 4 km / h like the average person. can be changed by the Inspector.
+
+> **People with special needs:** <br /> 
+    Automatic displacement speed 3 km / h, less than average. Depending on the special need we will change. can be changed by the Inspector.
+
+> **Sensing stick:**
+    Length - one meter and twenty centimeters according to an Internet search. can be changed by the Inspector.
+    Color change through the Inspector
+
+> **Glasses:**
+  The expiration time for resource efficiency is about half the time of the task. can be changed by the Inspector.
+
+> **Watch :**
+    Time: We will start in 5 minutes and if it is necessary to increase or decrease, we will do so later. can be changed by the Inspector.
+
+> **lamp:**
+    The amount of light after lighting. can be changed by the Inspector.
+
+> **Map:**
+    It will be possible to resize the map through the Inspector
+
+
 
 ### _Section 4 -The behaviors:_
 ***
