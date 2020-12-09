@@ -110,9 +110,11 @@
 
 ### _Section 3 - Properties\Fields:_
 ***
-* **What will be the properties (fields) of each component?**
-
-* **How do you set the numerical properties so that the game is balanced? Suggest numbers Initials make sense; Explain the calculation you made to reach these numbers.**
+* **What will be the properties (fields) of each component? How do you set the numerical properties so that the game is balanced? Suggest numbers Initials make sense; Explain the calculation you made to reach these numbers.**
+> **The player:**
+  Walking speed - 4 km / h like the average person
+  Running speed - 10 km / h like the average person
+  Jump strength - Relative to the player's mass So suppose the man's mass is 50 kilos then he is given 50 Newtons up.
 
 * **What characteristics can be changed by the designers (through the Inspector), and which will be defined as fixed in the code?**
 
