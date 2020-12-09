@@ -75,16 +75,38 @@
 > **Nature - GameObject:** <br />
     sprite renderer, Collider, tag.
 
-> **City - GameObject:**
+> **City - GameObject:** <br />
     sprite renderer, Collider, Rigidbody, Tag.
 
-> **A piece of the map - GameObject:**
+> **A piece of the map - GameObject:** <br />
     Collider, Tag.
     changeImage - A script that will change the map icon according to the number of pieces of the map that the player has collected so far.
     addButton - A script that will add a button that if the player clicks on it will move to the next city, the button will appear only after collecting 
     the piece that city.
 
+> **Level Manager -  GameObject:** <br />
+    LevelManager - A script that will manage the transition between cities.
+
+> **Camera - GameObject:** <br />
+    CameraMovement - A script that will be responsible for the camera tracking the player.
+
+> **Clock - GameObject:**
+    sprite renderer, Time - A script that is responsible for displaying the time remaining if the time runs out the player is disqualified.
+
+> **Switch - GameObject:** <br />
+    sprite renderer, Audio Source, Animation.
+    OnOff: A script that is responsible for turning the lamp on and off.
+
+> **Lamp - GameObject:** <br />
+    sprite renderer, Light, Switch.
+
+> **Box - GameObject:** <br />
+    sprite renderer, Collider, Animation, and a  script that will be responsible for opening a canvas that shows the lock-up close.
+
 * **How do you design the components so that they are small and focused and reusable?**
+    We have designed the components so that each component will be responsible for a single attribute and not for several attributes in parallel which 
+    will allow the reuse of several objects.
+    For example, the movement of ordinary people and also people with special needs.
 
 ### _Section 3 - Properties\Fields:_
 ***
