@@ -53,7 +53,8 @@
 ### _Section 4 -The behaviors:_
 ***
 
-* **What complex phenomena will be created in the world of the game, as a result of the simple rules of behavior of different objects?**
+* **What complex phenomena will be created in the world of the game, as a result of the simple rules of behavior of different objects?** <br />
+    The glasses - allows the player to see more clearly the world where the world is blurred.
 
 ### _Section 5 - Information:_
 ***
@@ -75,9 +76,8 @@
 ***
 
 * **What will be the player's method of controlling the state of the game: will his control be direct or indirect?
-   Is it in real-time or according to theories? Using the keyboard/mouse/other methods?**
-
-Direct real-time control with keyboard and mouse.
+   Is it in real-time or according to theories? Using the keyboard/mouse/other methods?** <br />
+   Direct real-time control with keyboard and mouse.
 
 ### _Section 7 - Choices & Strategies_:
 ***
@@ -89,8 +89,7 @@ Direct real-time control with keyboard and mouse.
 ### _Section 8 - Economy:_
 ***
 
-* **Is there an economic system that can fit your game - internal (in-game) trading (or external) out-of-game trading?**
-
+* **Is there an economic system that can fit your game - internal (in-game) trading (or external) out-of-game trading?** <br />
     We have no internal or external economy. The resources that the player finds cannot be traded and we do not have a business model, the game is non- 
     profit.
 
