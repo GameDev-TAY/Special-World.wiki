@@ -29,6 +29,11 @@
       12. **Camera -** Deliver to the player what he needs to see from the sceneץ will be created at the beginning of the game and destroyed at the end 
             of the game.
     * ### **Objects within the mission in a city characterized by blindness and visual impairment:**
+        1. **Clock -** Shows the remaining time the player has for the mission
+        2. **Switch -** makes a sound and turns on the lamp light
+        3. **Lamp -** illuminates the darkroom
+        4. **Box -** stores glasses and has a lock
+        5. **Glasses -** Allow the player to see the secret without blurring
 
 
 
