@@ -47,8 +47,25 @@
     mover - a script that will allow movement with the help of arrows. <br />
     Resource Connection: A script that will connect the player to a resource when the player chooses to use it (we may do this differently). <br />
     Collector - A script that will allow the collection of resources. <br />
-    
- 
+
+> **People - GameObject:** <br />
+     sprite renderer, Collider, Rigidbody, Animation, tag.
+     mover - A script that will allow automatic movement.
+
+> **People with special needs - GameObject:**  <br />
+    sprite renderer, Collider, Rigidbody, Animation, tag.
+    mover - A script that will allow automatic movement.
+
+> **Backpack - UI Button:**  <br />
+    sprite renderer, openAndCloseBag - A script whose function is to open and display all resources and close the backpack.
+   ** Components may be added to this object.**
+
+> **eyeglasses - GameObject:** <br />
+     sprite renderer, Rigidbody, and A script that makes the player see the world well and not blur.
+
+> **Map - UI image:** 
+    8 sprite renderer - After the player collects a piece of the map, the map image will be updated.
+
 
 * **How do you design the components so that they are small and focused and reusable?**
 
