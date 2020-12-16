@@ -57,8 +57,8 @@
     mover - A script that will allow automatic movement.
 
 > **Backpack - UI Button:**  <br />
-    sprite renderer, openAndCloseBag - A script whose function is to open and display all resources and close the backpack.
-   ** Components may be added to this object.**
+    sprite renderer, openAndCloseBag - A script whose function is to open and display all resources and close the backpack. <br />
+   **Components may be added to this object**
 
 > **eyeglasses - GameObject:** <br />
      sprite renderer, Rigidbody, and A script that makes the player see the world well and not blur.
