@@ -1,6 +1,6 @@
 ## **Welcome to the Special-World wiki!**
 
-In this game we create a game whose goal is to raise awareness about people with disabilities while the player enjoys the game, the story, the graphics and the tasks.
+In this game we create a game whose goal is to raise awareness about people with disabilities while the player enjoys the game, the story, the graphics and the missions.
 
 **About us:**
 
